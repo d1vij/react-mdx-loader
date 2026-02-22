@@ -1,9 +1,15 @@
 import { defineConfig } from "bunup";
 
 export default defineConfig({
+    entry:["src/index.tsx", "src/vitePlugin.ts"],
+    format: ["esm"],
+    dts: true,
     clean: true,
-    minify: true,
-    unused: {
-        level: "error",
-    },
+    splitting: false,
+    external: [
+        "react",
+        "react/jsx-runtime",
+        "react/jsx-dev-runtime",
+        "@mdx-js/rollup",
+    ],
 });
