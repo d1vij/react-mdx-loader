@@ -5,7 +5,7 @@
         "url": "https://github.com/d1vij/react-mdx-loader"
     },
     "homepage": "https://github.com/d1vij/react-mdx-loader",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Supporting lib to create content driven sites using MDX",
     "license": "MIT",
     "files": [
