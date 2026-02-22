@@ -1,11 +1,13 @@
 import { cn } from "@d1vij/shit-i-always-use";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { useStyles } from "@/StyleContext";
 import type { ElementProps, JSX } from "./types";
 
-const selfOrigin = new URL(window.location.href).origin.toString();
-
 export function Anchor(props: ElementProps<"a">): JSX {
+    const selfOrigin = useMemo(
+        () => new URL(window.location.href).origin.toString(),
+        [],
+    );
     const styles = useStyles();
     const [target] = useState<"_self" | "_blank">(() => {
         const href = props.href;
