@@ -1,40 +1,39 @@
 import { createContext, useContext } from "react";
-import type { HeaderLevels } from "./components/Elements/types";
-export type StyleClasses =
-    // HEADER
-    | "header"
-    | `header_${HeaderLevels}`
-    /**
-     *  The hover icon for header
-     */
-    | "header_icon"
-    // INTERACTIVE
-    | "anchor"
-    | "button"
-    // TEXT
-    | "bold"
-    | "italic"
-    | "span"
-    | "striked"
-    | "paragraph"
-    | "code"
-    | "preformatted"
-    | "blockquote"
-    | "horizontal_line"
-    | "image"
 
-    // LIST
-    | "list"
-    | `${"un" | ""}ordered_list`
-    | "list_item"
+export const StyleClassesList = [
+    "header",
+    "header_1",
+    "header_2",
+    "header_3",
+    "header_4",
+    "header_5",
+    "header_6",
+    "header_icon",
+    "anchor",
+    "button",
+    "bold",
+    "italic",
+    "span",
+    "striked",
+    "paragraph",
+    "code",
+    "preformatted",
+    "blockquote",
+    "horizontal_line",
+    "image",
+    "list",
+    "unordered_list",
+    "ordered_list",
+    "list_item",
+    "table",
+    "table_head",
+    "table_head_cell",
+    "table_body",
+    "table_row",
+    "table_data",
+] as const;
 
-    // TABLE
-    | "table"
-    | "table_head"
-    | "table_head_cell"
-    | "table_body"
-    | "table_row"
-    | "table_data";
+export type StyleClasses = (typeof StyleClassesList)[number];
 export type StyleClassesMap = Partial<{
     [K in StyleClasses]: string;
 }>;
