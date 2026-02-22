@@ -2,7 +2,7 @@ import mdx, { type Options as MDXOptions } from "@mdx-js/rollup";
 import type { Plugin, UserConfig } from "vite";
 
 type MDXLoaderPluginOptions = {
-    mdxPluginOptions: MDXOptions;
+    mdxPluginOptions?: MDXOptions;
 };
 /**
  * Vite plugin to support MDX conversion.
