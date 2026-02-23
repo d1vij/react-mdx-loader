@@ -16,7 +16,8 @@
             }
         },
         "./plugin": {
-            "import": "./dist/plugin.js"
+            "import": "./dist/vitePlugin.js",
+            "types": "./dist/vitePlugin.d.ts"
         },
         "./package.json": "./package.json"
     },
